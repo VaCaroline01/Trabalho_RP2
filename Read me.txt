@@ -1,0 +1,20 @@
+Execute o 'Executar_Projeto.bat', ele roda em ordem os códigos (precisa fechar as abas para seguir)
+
+São executáveis separadamente, mas deve rodar primeiramente 'RP tratamento+kmeans.py', pois ele que trata as bases de dados
+
+Explicação básica por código:
+
+RP tratamento+kmeans.py
+	Transforma os arquivos 'Dado RP' em uma base municipal limpa, executa o agrupamento K-Means e gera o arquivo CSV usado por todos os outros códigos
+
+graficos antesxdepos kmeans.py
+	Mostra como o K-Means parte de centroides posicionados aleatoriamente e os desloca até encontrar a divisão final dos municípios
+
+grafico cotovelo e silhueta.py
+	Realiza os testes estatísticos para avaliar qual quantidade de grupos oferece a melhor divisão
+
+RP Ward.py
+	Aplica a Clusterização Hierárquica Aglomerativa pelo método de Ward sobre a mesma base tratada do K-Means
+
+dendograma.py
+	Constrói a representação visual da estrutura hierárquica prevista na metodologia do artigo e detalha a ordem exata em que os 221 municípios são aglomerados
