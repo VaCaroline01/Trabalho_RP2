@@ -2,9 +2,9 @@
 
 ## Integrantes do Grupo
 
-Ana Beatriz Rosa Valadares - 14745272
-Marcio Lopes de Oliveira Filho - 14712744
-Valéria Caroline Silva - 14677401
+Ana Beatriz Rosa Valadares - 14745272 <br>
+Marcio Lopes de Oliveira Filho - 14712744 <br>
+Valéria Caroline Silva - 14677401 <br>
 
 ## Sobre o projeto
 
